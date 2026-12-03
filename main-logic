@@ -13,13 +13,7 @@
 			<span class="filter <mvt:if expr="g.gender EQ 'Men-Women'">gen_u_sel selected_filter<mvt:else>gen_u</mvt:if>" title="Unisex" rel="/mm5/merchant.mvc?Screen=PRDSL&filtering=1&gender=<mvt:if expr="g.gender NE 'Men-Women'">Men-Women</mvt:if>&weather=&mvt:global:weather;&style=<mvt:if expr="g.style NE 'Dress'">&mvt:global:style;</mvt:if>&isize=&mvt:global:isize;&pockets=&mvt:global:pockets;&price=&mvt:global:price;"></span> 
 			<span class="filter <mvt:if expr="g.gender EQ 'Men'">gen_m_sel selected_filter<mvt:else>gen_m</mvt:if>" title="Men" rel="/mm5/merchant.mvc?Screen=PRDSL&filtering=1&gender=<mvt:if expr="g.gender NE 'Men'">Men</mvt:if>&weather=&mvt:global:weather;&style=<mvt:if expr="g.style NE 'Dress'">&mvt:global:style;</mvt:if>&isize=&mvt:global:isize;&pockets=&mvt:global:pockets;&price=&mvt:global:price;"></span>
 		</div>
-		
-		<!--Weather Filter-->
-		<div class="filter_container_2">
-			<span class="filter <mvt:if expr="g.weather EQ 'Sunny'">wea_s_sel selected_filter<mvt:else>wea_s</mvt:if>" title="Sunny" rel="/mm5/merchant.mvc?Screen=PRDSL&filtering=1&gender=&mvt:global:gender;&weather=<mvt:if expr="g.weather NE 'Sunny'">Sunny</mvt:if>&style=&mvt:global:style;&isize=&mvt:global:isize;&pockets=&mvt:global:pockets;&price=&mvt:global:price;"></span>
-			<span class="filter <mvt:if expr="g.weather EQ 'Cloudy'">wea_c_sel selected_filter<mvt:else>wea_c</mvt:if>" title="Cloudy" rel="/mm5/merchant.mvc?Screen=PRDSL&filtering=1&gender=&mvt:global:gender;&weather=<mvt:if expr="g.weather NE 'Cloudy'">Cloudy</mvt:if>&style=&mvt:global:style;&isize=&mvt:global:isize;&pockets=&mvt:global:pockets;&price=&mvt:global:price;"></span> 
-			<span class="filter <mvt:if expr="g.weather EQ 'Snow'">wea_r_sel selected_filter<mvt:else>wea_r</mvt:if>" title="Snow" rel="/mm5/merchant.mvc?Screen=PRDSL&filtering=1&gender=&mvt:global:gender;&weather=<mvt:if expr="g.weather NE 'Snow'">Snow</mvt:if>&style=&mvt:global:style;&isize=&mvt:global:isize;&pockets=&mvt:global:pockets;&price=&mvt:global:price;"></span>
-		</div>
+	
 		
 		<!--Style Filter-->	
 		<mvt:if expr="g.gender EQ 'Women' OR g.gender EQ 'Men'">
