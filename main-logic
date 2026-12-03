@@ -5,7 +5,7 @@
 		<span class="filter filter_restart" title="RESTART" rel="/mm5/merchant.mvc?Screen=PRDSL&filtering=1&gender=&weather=&style=&isize=&pockets=&price="></span>
 	</div>
 	
-	<div id="filtering_nav">
+	<div id="filtering_nav_2">
 	
 		<!--Gender Filter-->
 		<div class="filter_container">
